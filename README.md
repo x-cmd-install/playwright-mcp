@@ -33,26 +33,26 @@ Total: **2,466** lines of code across **20** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.86` (2026-11-18)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 40,333 · **Forks**: 3,511 · **Open issues**: 948 · **Contributors**: 66
+- **Stars**: 40,389 · **Forks**: 3,522 · **Open issues**: 948 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 605 · **Open PRs**: 1 · **Closed issues**: 944 · **Open issues**: 4 · **Commits**: 637
+- **Releases**: 76 · **Merged PRs**: 606 · **Open PRs**: 1 · **Closed issues**: 944 · **Open issues**: 4 · **Commits**: 638
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 30 | 1 | 29 | 4 | 25 |
-| last60d | 2026-10-01 | 3 | 42 | 1 | 46 | 4 | 42 |
-| 90d | 2026-09-01 | 7 | 59 | 1 | 67 | 4 | 58 |
-| last180d | 2026-06-03 | 11 | 85 | 1 | 96 | 4 | 85 |
-| 360d | 2025-12-05 | 35 | 207 | 1 | 291 | 4 | 217 |
-| last720d | 2024-12-10 | 76 | 604 | 1 | 944 | 4 | 637 |
+| 30d | 2026-11-01 | 2 | 30 | 1 | 28 | 4 | 26 |
+| last60d | 2026-10-02 | 3 | 43 | 1 | 46 | 4 | 43 |
+| 90d | 2026-09-02 | 6 | 60 | 1 | 66 | 4 | 59 |
+| last180d | 2026-06-04 | 11 | 85 | 1 | 96 | 4 | 86 |
+| 360d | 2025-12-06 | 34 | 208 | 1 | 291 | 4 | 218 |
+| last720d | 2024-12-11 | 76 | 605 | 1 | 944 | 4 | 638 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for playwright-mcp lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:45:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:24:39Z._
