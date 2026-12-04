@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.0.86"
   latestRelease: "v0.0.86"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:23:49Z
+  collectedAt: 2026-12-04T03:35:10Z
 timeline:
   created: 2025-03-21
   lastCommit: 2026-12-01
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-18
   lastPrerelease: 
 popularity:
-  star: 40441
-  watcher: 151
-  fork: 3528
+  star: 40489
+  watcher: 150
+  fork: 3532
   release: 76
   contributor: 67
   pullRequest: 892
@@ -30,63 +30,63 @@ language:
 totalBytes: 49971
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 2
-    mergedPR: 31
+    mergedPR: 28
     openPR: 0
-    closedIssue: 28
-    openIssue: 4
+    closedIssue: 27
+    openIssue: 1
     commit: 27
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 3
     mergedPR: 44
     openPR: 0
-    closedIssue: 45
-    openIssue: 4
+    closedIssue: 48
+    openIssue: 1
     commit: 44
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 6
     mergedPR: 60
     openPR: 0
-    closedIssue: 66
-    openIssue: 4
+    closedIssue: 69
+    openIssue: 1
     commit: 60
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 11
     mergedPR: 86
     openPR: 0
-    closedIssue: 96
-    openIssue: 4
+    closedIssue: 98
+    openIssue: 1
     commit: 87
   last360d:
-    since: 2025-12-07
-    release: 34
-    mergedPR: 209
+    since: 2025-12-09
+    release: 33
+    mergedPR: 208
     openPR: 0
-    closedIssue: 288
-    openIssue: 4
+    closedIssue: 290
+    openIssue: 1
     commit: 219
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 76
     mergedPR: 606
     openPR: 0
-    closedIssue: 944
-    openIssue: 4
+    closedIssue: 947
+    openIssue: 1
     commit: 639
 total:
   release: 76
   mergedPR: 607
   openPR: 0
-  closedIssue: 944
-  openIssue: 4
+  closedIssue: 947
+  openIssue: 1
   commit: 639
 ---
 path: /home/runner/.x-repo/github.com/microsoft/playwright-mcp
-collectedAt: 2026-12-02T23:23:52Z
+collectedAt: 2026-12-04T03:35:12Z
 loc:
   Json:
     code: 1378
