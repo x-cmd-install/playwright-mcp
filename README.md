@@ -37,7 +37,7 @@ Total: **2,473** lines of code across **20** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 40,943 · **Forks**: 3,586 · **Open issues**: 953 · **Contributors**: 67
+- **Stars**: 40,980 · **Forks**: 3,596 · **Open issues**: 953 · **Contributors**: 67
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,473** lines of code across **20** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 22 | 0 | 16 | 0 | 22 |
-| last60d | 2026-10-13 | 4 | 50 | 0 | 50 | 0 | 50 |
-| 90d | 2026-09-13 | 7 | 68 | 0 | 72 | 0 | 69 |
-| last180d | 2026-06-15 | 11 | 93 | 0 | 99 | 0 | 93 |
-| 360d | 2025-12-17 | 33 | 215 | 0 | 285 | 0 | 226 |
-| last720d | 2024-12-22 | 77 | 615 | 0 | 953 | 0 | 648 |
+| 30d | 2026-11-13 | 2 | 20 | 0 | 14 | 0 | 11 |
+| last60d | 2026-10-14 | 4 | 50 | 0 | 50 | 0 | 49 |
+| 90d | 2026-09-14 | 7 | 66 | 0 | 72 | 0 | 60 |
+| last180d | 2026-06-16 | 11 | 93 | 0 | 98 | 0 | 92 |
+| 360d | 2025-12-18 | 33 | 215 | 0 | 283 | 0 | 223 |
+| last720d | 2024-12-23 | 77 | 615 | 0 | 953 | 0 | 648 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for playwright-mcp lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:06:06Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:26:14Z._
