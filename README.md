@@ -32,27 +32,36 @@ Total: **2,473** lines of code across **20** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.0.87` (2026-12-10)
-- **Last commit**: 2026-12-15
+- **Latest**: `v0.0.88` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 41,149 · **Forks**: 3,628 · **Open issues**: 960 · **Contributors**: 68
+- **Stars**: 41,190 · **Forks**: 3,634 · **Open issues**: 963 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 618 · **Open PRs**: 0 · **Closed issues**: 957 · **Open issues**: 3 · **Commits**: 650
+- **Releases**: 78 · **Merged PRs**: 620 · **Open PRs**: 0 · **Closed issues**: 960 · **Open issues**: 3 · **Commits**: 652
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 17 | 0 | 15 | 3 | 13 |
-| last60d | 2026-10-18 | 4 | 51 | 0 | 52 | 3 | 51 |
-| 90d | 2026-09-18 | 6 | 62 | 0 | 71 | 3 | 62 |
-| last180d | 2026-06-20 | 11 | 94 | 0 | 102 | 3 | 94 |
-| 360d | 2025-12-22 | 32 | 214 | 0 | 286 | 3 | 225 |
-| last720d | 2024-12-27 | 77 | 617 | 0 | 957 | 3 | 650 |
+| 30d | 2026-11-18 | 3 | 15 | 0 | 18 | 3 | 15 |
+| last60d | 2026-10-19 | 5 | 53 | 0 | 53 | 3 | 53 |
+| 90d | 2026-09-19 | 6 | 64 | 0 | 73 | 3 | 64 |
+| last180d | 2026-06-21 | 12 | 96 | 0 | 105 | 3 | 96 |
+| 360d | 2025-12-23 | 33 | 216 | 0 | 289 | 3 | 227 |
+| last720d | 2024-12-28 | 78 | 619 | 0 | 960 | 3 | 652 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/playwright-mcp). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.0.87` | ✅ latest |
+| Nix unstable | `0.0.84` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for playwright-mcp lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:17:13Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:39:05Z._
