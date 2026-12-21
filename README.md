@@ -37,22 +37,31 @@ Total: **2,473** lines of code across **20** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,246 · **Forks**: 3,641 · **Open issues**: 965 · **Contributors**: 68
+- **Stars**: 41,285 · **Forks**: 3,651 · **Open issues**: 965 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 620 · **Open PRs**: 0 · **Closed issues**: 962 · **Open issues**: 3 · **Commits**: 652
+- **Releases**: 78 · **Merged PRs**: 620 · **Open PRs**: 0 · **Closed issues**: 963 · **Open issues**: 2 · **Commits**: 652
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 15 | 0 | 20 | 3 | 15 |
-| last60d | 2026-10-21 | 5 | 53 | 0 | 53 | 3 | 53 |
-| 90d | 2026-09-21 | 6 | 64 | 0 | 75 | 3 | 64 |
-| last180d | 2026-06-23 | 12 | 96 | 0 | 107 | 3 | 96 |
-| 360d | 2025-12-25 | 33 | 216 | 0 | 288 | 3 | 227 |
-| last720d | 2024-12-30 | 78 | 619 | 0 | 962 | 3 | 652 |
+| 30d | 2026-11-21 | 2 | 15 | 0 | 21 | 2 | 15 |
+| last60d | 2026-10-22 | 5 | 52 | 0 | 54 | 2 | 52 |
+| 90d | 2026-09-22 | 6 | 64 | 0 | 75 | 2 | 63 |
+| last180d | 2026-06-24 | 12 | 94 | 0 | 108 | 2 | 92 |
+| 360d | 2025-12-26 | 33 | 215 | 0 | 288 | 2 | 223 |
+| last720d | 2024-12-31 | 78 | 619 | 0 | 963 | 2 | 652 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/playwright-mcp). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.0.88` | ✅ latest |
+| Nix unstable | `0.0.84` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for playwright-mcp lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:21:04Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:56:48Z._
