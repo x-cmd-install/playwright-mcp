@@ -14,12 +14,12 @@ x install playwright-mcp
 
 ## Code insight
 
-Total: **2,473** lines of code across **20** files in the top 5 languages.
+Total: **2,474** lines of code across **20** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,377 | 0 | 0 | 3 |
-| TypeScript | 625 | 349 | 129 | 10 |
+| TypeScript | 626 | 354 | 130 | 10 |
 | JavaScript | 281 | 89 | 37 | 4 |
 | Sh | 136 | 18 | 21 | 2 |
 | Dockerfile | 54 | 35 | 16 | 1 |
@@ -33,26 +33,26 @@ Total: **2,473** lines of code across **20** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.88` (2026-12-17)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 41,564 · **Forks**: 3,693 · **Open issues**: 973 · **Contributors**: 69
+- **Stars**: 41,630 · **Forks**: 3,699 · **Open issues**: 974 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 624 · **Open PRs**: 1 · **Closed issues**: 973 · **Open issues**: 0 · **Commits**: 656
+- **Releases**: 78 · **Merged PRs**: 626 · **Open PRs**: 0 · **Closed issues**: 973 · **Open issues**: 1 · **Commits**: 658
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 18 | 1 | 28 | 0 | 17 |
-| last60d | 2026-10-29 | 5 | 56 | 1 | 61 | 0 | 46 |
-| 90d | 2026-09-29 | 5 | 61 | 1 | 78 | 0 | 61 |
-| last180d | 2026-07-01 | 11 | 95 | 1 | 116 | 0 | 96 |
-| 360d | 2026-01-02 | 32 | 215 | 1 | 292 | 0 | 226 |
-| last720d | 2025-01-07 | 78 | 623 | 1 | 973 | 0 | 656 |
+| 30d | 2026-11-29 | 2 | 20 | 0 | 27 | 1 | 19 |
+| last60d | 2026-10-30 | 5 | 53 | 0 | 60 | 1 | 48 |
+| 90d | 2026-09-30 | 5 | 63 | 0 | 78 | 1 | 63 |
+| last180d | 2026-07-02 | 11 | 97 | 0 | 115 | 1 | 98 |
+| 360d | 2026-01-03 | 32 | 217 | 0 | 291 | 1 | 228 |
+| last720d | 2025-01-08 | 78 | 625 | 0 | 973 | 1 | 658 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for playwright-mcp lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:00:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:05Z._
